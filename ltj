@@ -1,0 +1,11 @@
+echo "# ltj" >> README.md 
+git init 
+git add README.md 
+git commit -m "首次提交" 
+git branch -M main 
+git remote add origin git@github.com:baizix5656-svg/ltj.git
+ git push -u origin main
+git remote add origin git@github.com:baizix5656-svg/ltj.git
+ git branch -M main 
+git push -u origin main
+ 
